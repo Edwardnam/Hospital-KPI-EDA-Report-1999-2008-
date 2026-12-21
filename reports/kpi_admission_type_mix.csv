@@ -1,0 +1,7 @@
+admission_type,encounters,share_pct,avg_los_days,readmit_30d_pct
+Emergency,53990,53.05,4.38,11.52
+Elective,18869,18.54,4.32,10.39
+Urgent,18480,18.16,4.61,11.18
+Unknown,10396,10.22,4.24,10.66
+Trauma Center,21,0.02,4.86,0.0
+Newborn,10,0.01,3.2,10.0

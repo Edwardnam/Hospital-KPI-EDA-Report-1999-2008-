@@ -1,0 +1,12 @@
+discharge_disposition_id,encounters,readmit_30d_pct,excluded_from_model
+1,60234,9.3,False
+3,13954,14.66,False
+6,12902,12.7,False
+18,3691,12.44,False
+2,2128,16.07,False
+22,1993,27.7,False
+11,1642,0.0,True
+5,1184,20.86,False
+25,989,9.3,False
+4,815,12.76,False
+7,623,14.45,False

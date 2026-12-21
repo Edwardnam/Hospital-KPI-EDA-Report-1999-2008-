@@ -1,0 +1,41 @@
+{
+  "cohort": {
+    "encounters": 99340,
+    "patients": 69987,
+    "excluded_death_or_hospice": 2423,
+    "readmit_30_rate": 0.1139,
+    "train_encounters": 79567,
+    "test_encounters": 19773,
+    "test_patients": 13998
+  },
+  "cv_roc_auc": {
+    "lightgbm": {
+      "mean": 0.6817,
+      "std": 0.0029
+    },
+    "logreg": {
+      "mean": 0.6607,
+      "std": 0.0037
+    }
+  },
+  "test": {
+    "logreg": {
+      "roc_auc": 0.6726,
+      "pr_auc": 0.2256,
+      "pr_auc_baseline": 0.1135,
+      "brier": 0.0959,
+      "brier_baseline": 0.1006
+    },
+    "lightgbm": {
+      "roc_auc": 0.6903,
+      "pr_auc": 0.2504,
+      "pr_auc_baseline": 0.1135,
+      "brier": 0.0945,
+      "brier_baseline": 0.1006
+    }
+  },
+  "operating_point": {
+    "flag_top_share": 0.2,
+    "risk_threshold": 0.1572
+  }
+}

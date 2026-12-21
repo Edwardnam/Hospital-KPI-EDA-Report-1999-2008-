@@ -1,0 +1,11 @@
+fold,model,roc_auc
+0,logreg,0.6643
+0,lightgbm,0.6846
+1,logreg,0.6558
+1,lightgbm,0.6847
+2,logreg,0.6581
+2,lightgbm,0.6788
+3,logreg,0.6638
+3,lightgbm,0.6789
+4,logreg,0.6615
+4,lightgbm,0.6816

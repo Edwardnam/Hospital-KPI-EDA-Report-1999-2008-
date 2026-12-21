@@ -1,0 +1,4 @@
+readmitted,encounters,avg_los_days,median_los_days,avg_medications
+<30,11357,4.77,4.0,16.9
+>30,35545,4.5,4.0,16.3
+NO,54864,4.25,3.0,15.7
