@@ -1,0 +1,19 @@
+payer,encounters,share_pct,readmit_30d_pct
+Not recorded,40256,39.56,11.49
+Medicare,32439,31.88,11.75
+HMO,6274,6.17,10.26
+Self-pay,5007,4.92,10.19
+Blue Cross,4655,4.57,9.15
+Medicaid,3532,3.47,11.78
+Other (CP),2533,2.49,8.45
+Other (UN),2448,2.41,9.27
+Other (CM),1937,1.9,10.22
+Other (OG),1033,1.02,13.17
+Other (PO),592,0.58,7.43
+Other (DM),549,0.54,11.66
+Other (CH),146,0.14,8.9
+Other (WC),135,0.13,3.7
+Other (OT),95,0.09,7.37
+Other (MP),79,0.08,11.39
+Other (SI),55,0.05,12.73
+Other (FR),1,0.0,0.0
